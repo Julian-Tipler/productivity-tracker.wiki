@@ -1,4 +1,4 @@
-***User
+***User***
 |   field   | data type |  details |
 |:---------:|:---------:|:--------:|
 | id        | integer   | not null |
