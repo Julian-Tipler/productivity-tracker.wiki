@@ -16,5 +16,6 @@
 |   field   | data type |  details |
 |:---------:|:---------:|:--------:|
 | id        | integer   | not null |
+| userId    | reference   | not null |
 | date | timestamp    | not null |
 | rating  | string    | not null |
