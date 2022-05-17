@@ -4,6 +4,7 @@
 | id        | integer   | not null |
 | firstName | string    | not null |
 | lastName  | string    | not null |
+| categoryIds | reference array | not null |
 
 ***Category***
 |   field   | data type |  details |
