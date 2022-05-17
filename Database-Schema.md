@@ -9,6 +9,7 @@
 |   field   | data type |  details |
 |:---------:|:---------:|:--------:|
 | id        | integer   | not null |
+| userId | reference | not null |
 | title | string    | not null |
 | ratingParameter  | string    | not null |
 
@@ -17,5 +18,6 @@
 |:---------:|:---------:|:--------:|
 | id        | integer   | not null |
 | userId    | reference   | not null |
+| category | reference | not null|
 | date | timestamp    | not null |
 | rating  | string    | not null |
